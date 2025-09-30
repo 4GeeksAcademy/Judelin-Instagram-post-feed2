@@ -1,0 +1,92 @@
+body {
+    background-color: black;
+}
+
+.container {
+    background: white;
+    width: 410px;
+    height: 580px;
+    margin: auto;
+}
+
+.div-header {
+    display: flex;
+    margin-top: 50px;
+    height: 66px;
+}
+
+.div-header div:first-child {
+    width: 80%;
+    display: flex;
+    margin-top: 10px;
+}
+
+h4 {
+    margin-top: 3px;
+    font-size: 18px;
+}
+
+
+.html-icon {
+    font-size: 35px;
+    margin-top: 8px;
+}
+
+.fa-ellipsis-vertical {
+    font-size: 30px;
+}
+
+.div-header div:last-child {
+    width: 20%;
+
+    text-align: end;
+    margin-top: 17px;
+}
+
+img {
+    width: 410px;
+    height: 300px;
+}
+
+/* .button {
+    font-size: 30px;
+    cursor: pointer;
+}
+.button :hover{
+    background: rgb(31, 233, 169);
+} */
+.div-icons {
+    display: flex;
+    font-size: 30px;
+    margin: 13px 0px 0 8px;
+    opacity: 0.5;
+}
+
+.div-icons .div-icons1 {
+    width: 80%;
+}
+
+.div-icons .div-icons2 {
+    width: 19%;
+    text-align: end;
+    margin-right: 10px;
+}
+
+.div-description {
+    /* margin-bottom: 16px; */
+    margin-right: 5px;
+    margin-left: 8px;
+    padding-bottom: 20px;
+
+}
+
+.div-description p:first-child {
+    margin-bottom: 0;
+}
+
+/* .div-description p:last-child{
+    
+  
+    margin-bottom: 20px;
+   
+} */
